@@ -1,0 +1,1582 @@
+fileFormatVersion: 2
+guid: ac31f5c736f648844aa29794d45509a2
+ScriptedImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 2
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: b2a9591990af98743ba3ff7cf1000886, type: 3}
+  textureImporterSettings:
+    alphaSource: 1
+    mipMapMode: 0
+    enableMipMap: 1
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+    convertToNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+    swizzle: 50462976
+    isReadable: 0
+    streamingMipmaps: 1
+    streamingMipmapsPriority: 0
+    vTOnly: 0
+    ignoreMipmapLimit: 0
+    nPOTScale: 1
+    sRGBTexture: 1
+    spriteMode: 2
+    spriteExtrude: 1
+    spriteMeshType: 1
+    alignment: 0
+    spritePivot: {x: 0.5, y: 0.5}
+    spritePixelsToUnits: 100
+    spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+    spriteGenerateFallbackPhysicsShape: 0
+    generateCubemap: 6
+    cubemapConvolution: 0
+    seamlessCubemap: 0
+    alphaIsTransparency: 1
+    spriteTessellationDetail: -1
+    textureType: 8
+    textureShape: 1
+    singleChannelComponent: 0
+    flipbookRows: 0
+    flipbookColumns: 0
+    ignorePngGamma: 0
+    cookieMode: 0
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+    normalMap: 0
+    textureFormat: 0
+    maxTextureSize: 0
+    lightmap: 0
+    compressionQuality: 0
+    linearTexture: 0
+    grayScaleToAlpha: 0
+    rGBM: 0
+    cubemapConvolutionSteps: 0
+    cubemapConvolutionExponent: 0
+    maxTextureSizeSet: 0
+    compressionQualitySet: 0
+    textureFormatSet: 0
+    applyGammaDecoding: 0
+  singleSpriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  multiSpriteImportData: []
+  layeredSpriteImportData:
+  - name: cover
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 478
+      y: 128
+      width: 27
+      height: 30
+    spriteID: acd47ae93de467c49ad9fa893c0a1519
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 478, y: 128}
+    spritePosition: {x: 55, y: 144}
+  - name: R arm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 400
+      y: 128
+      width: 70
+      height: 79
+    spriteID: c44f6d6f286d30e409dc0138b01772ec
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 400, y: 128}
+    spritePosition: {x: 74, y: 123}
+  - name: second extend
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 483
+      y: 224
+      width: 16
+      height: 20
+    spriteID: 330bfc45acfbc814d9319fabc71099e4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 483, y: 224}
+    spritePosition: {x: 97, y: 196}
+  - name: green part
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 455
+      y: 77
+      width: 53
+      height: 29
+    spriteID: 6af81baac275c774197f6ba5f97a2f75
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 455, y: 77}
+    spritePosition: {x: 45, y: 199}
+  - name: blade
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 351
+      width: 31
+      height: 42
+    spriteID: 71f49bf4010433d4fba7dba88956be31
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 351}
+    spritePosition: {x: 36, y: 168}
+  - name: extender
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 205
+      y: 432
+      width: 12
+      height: 41
+    spriteID: 65f8118b27054764b869ba26eabe9744
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 205, y: 432}
+    spritePosition: {x: 83, y: 173}
+  - name: R arm kopiera
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 432
+      width: 89
+      height: 57
+    spriteID: 7519f634799c1254aacbebc89d57923a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 432}
+    spritePosition: {x: 340, y: 119}
+  - name: R ear
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 223
+      height: 248
+    spriteID: 856d62985409b664ab49a836a4fed80f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 0, y: 193}
+  - name: head
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 260
+      width: 186
+      height: 164
+    spriteID: 27f0cb3169f620f499675576860f1a2a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 260}
+    spritePosition: {x: 167, y: 205}
+  - name: torso
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 128
+      width: 157
+      height: 88
+    spriteID: 9340081b1df8e4b4fb292fe15e421d33
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 128}
+    spritePosition: {x: 169, y: 114}
+  - name: L ear
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 4
+      width: 212
+      height: 116
+    spriteID: c4f0843e268bf8747ac79bef2cb2191a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 4}
+    spritePosition: {x: 286, y: 317}
+  - name: R leg
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 455
+      y: 4
+      width: 33
+      height: 65
+    spriteID: 4a8099519645ba14296fd9e84ea7dcd9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 455, y: 4}
+    spritePosition: {x: 172, y: 15}
+  - name: lower torso
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 224
+      width: 124
+      height: 81
+    spriteID: 2c095dcffb0970c49a107662264f8a56
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 224}
+    spritePosition: {x: 189, y: 77}
+  - name: Layer 1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 101
+      y: 432
+      width: 96
+      height: 48
+    spriteID: 21051db998f2f164d84acd21df158490
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 101, y: 432}
+    spritePosition: {x: 24, y: 441}
+  - name: cover_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 478
+      y: 166
+      width: 27
+      height: 30
+    spriteID: 4431b4ac0e76fb04b95214c3f2792650
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 478, y: 166}
+    spritePosition: {x: 415, y: 147}
+  - name: R arm_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 367
+      y: 224
+      width: 67
+      height: 81
+    spriteID: fa5f6974df1b08744903a7da96c3467b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 367, y: 224}
+    spritePosition: {x: 357, y: 121}
+  - name: second extend_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 205
+      y: 481
+      width: 16
+      height: 21
+    spriteID: 00530d939c69eee4b97cddbe3fd38d5d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 205, y: 481}
+    spritePosition: {x: 384, y: 199}
+  - name: green part_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 313
+      width: 54
+      height: 30
+    spriteID: 93ae09824aaa1dd468f84ec1f0c354e2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 313}
+    spritePosition: {x: 399, y: 202}
+  - name: blade_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 274
+      y: 351
+      width: 31
+      height: 42
+    spriteID: 69389b7c7f3777d4791efa4ac558f02f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 274, y: 351}
+    spritePosition: {x: 430, y: 171}
+  - name: extender_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 496
+      y: 4
+      width: 12
+      height: 43
+    spriteID: a690fb89edad1f74884147eb862d297e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 496, y: 4}
+    spritePosition: {x: 402, y: 176}
+  - name: L leg
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 442
+      y: 224
+      width: 33
+      height: 67
+    spriteID: 0ccf22442dfca0742811ead1a50f1f98
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 442, y: 224}
+    spritePosition: {x: 326, y: 13}
+  spriteImportData:
+  - name: 
+    originalName: 
+    pivot: {x: 0, y: 0}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    spriteID: 
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 0, y: 0}
+    spritePosition: {x: 0, y: 0}
+  rigSpriteImportData:
+  - name: cover
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 478
+      y: 128
+      width: 27
+      height: 30
+    spriteID: acd47ae93de467c49ad9fa893c0a1519
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 478, y: 128}
+    spritePosition: {x: 55, y: 144}
+  - name: R arm
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 400
+      y: 128
+      width: 70
+      height: 79
+    spriteID: c44f6d6f286d30e409dc0138b01772ec
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 400, y: 128}
+    spritePosition: {x: 74, y: 123}
+  - name: second extend
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 483
+      y: 224
+      width: 16
+      height: 20
+    spriteID: 330bfc45acfbc814d9319fabc71099e4
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 483, y: 224}
+    spritePosition: {x: 97, y: 196}
+  - name: green part
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 455
+      y: 77
+      width: 53
+      height: 29
+    spriteID: 6af81baac275c774197f6ba5f97a2f75
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 455, y: 77}
+    spritePosition: {x: 45, y: 199}
+  - name: blade
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 351
+      width: 31
+      height: 42
+    spriteID: 71f49bf4010433d4fba7dba88956be31
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 351}
+    spritePosition: {x: 36, y: 168}
+  - name: extender
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 205
+      y: 432
+      width: 12
+      height: 41
+    spriteID: 65f8118b27054764b869ba26eabe9744
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 205, y: 432}
+    spritePosition: {x: 83, y: 173}
+  - name: R arm kopiera
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 432
+      width: 89
+      height: 57
+    spriteID: 7519f634799c1254aacbebc89d57923a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 432}
+    spritePosition: {x: 340, y: 119}
+  - name: R ear
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 4
+      width: 223
+      height: 248
+    spriteID: 856d62985409b664ab49a836a4fed80f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 4}
+    spritePosition: {x: 0, y: 193}
+  - name: head
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 4
+      y: 260
+      width: 186
+      height: 164
+    spriteID: 27f0cb3169f620f499675576860f1a2a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 4, y: 260}
+    spritePosition: {x: 167, y: 205}
+  - name: torso
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 128
+      width: 157
+      height: 88
+    spriteID: 9340081b1df8e4b4fb292fe15e421d33
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 128}
+    spritePosition: {x: 169, y: 114}
+  - name: L ear
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 4
+      width: 212
+      height: 116
+    spriteID: c4f0843e268bf8747ac79bef2cb2191a
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 4}
+    spritePosition: {x: 286, y: 317}
+  - name: R leg
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 455
+      y: 4
+      width: 33
+      height: 65
+    spriteID: 4a8099519645ba14296fd9e84ea7dcd9
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 455, y: 4}
+    spritePosition: {x: 172, y: 15}
+  - name: lower torso
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 224
+      width: 124
+      height: 81
+    spriteID: 2c095dcffb0970c49a107662264f8a56
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 224}
+    spritePosition: {x: 189, y: 77}
+  - name: Layer 1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 101
+      y: 432
+      width: 96
+      height: 48
+    spriteID: 21051db998f2f164d84acd21df158490
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 101, y: 432}
+    spritePosition: {x: 24, y: 441}
+  - name: cover_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 478
+      y: 166
+      width: 27
+      height: 30
+    spriteID: 4431b4ac0e76fb04b95214c3f2792650
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 478, y: 166}
+    spritePosition: {x: 415, y: 147}
+  - name: R arm_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 367
+      y: 224
+      width: 67
+      height: 81
+    spriteID: fa5f6974df1b08744903a7da96c3467b
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 367, y: 224}
+    spritePosition: {x: 357, y: 121}
+  - name: second extend_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 205
+      y: 481
+      width: 16
+      height: 21
+    spriteID: 00530d939c69eee4b97cddbe3fd38d5d
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 205, y: 481}
+    spritePosition: {x: 384, y: 199}
+  - name: green part_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 235
+      y: 313
+      width: 54
+      height: 30
+    spriteID: 93ae09824aaa1dd468f84ec1f0c354e2
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 235, y: 313}
+    spritePosition: {x: 399, y: 202}
+  - name: blade_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 274
+      y: 351
+      width: 31
+      height: 42
+    spriteID: 69389b7c7f3777d4791efa4ac558f02f
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 274, y: 351}
+    spritePosition: {x: 430, y: 171}
+  - name: extender_1
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 496
+      y: 4
+      width: 12
+      height: 43
+    spriteID: a690fb89edad1f74884147eb862d297e
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 496, y: 4}
+    spritePosition: {x: 402, y: 176}
+  - name: L leg
+    originalName: 
+    pivot: {x: 0.5, y: 0.5}
+    alignment: 0
+    border: {x: 0, y: 0, z: 0, w: 0}
+    customData: 
+    rect:
+      serializedVersion: 2
+      x: 442
+      y: 224
+      width: 33
+      height: 67
+    spriteID: 0ccf22442dfca0742811ead1a50f1f98
+    spriteBone: []
+    spriteOutline: []
+    vertices: []
+    spritePhysicsOutline: []
+    indices: 
+    edges: []
+    tessellationDetail: 0
+    uvTransform: {x: 442, y: 224}
+    spritePosition: {x: 326, y: 13}
+  sharedRigSpriteImportData: []
+  mosaicSpriteImportData: []
+  sharedRigCharacterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  characterData:
+    bones: []
+    parts: []
+    dimension: {x: 0, y: 0}
+    characterGroups: []
+    pivot: {x: 0, y: 0}
+    boneReadOnly: 0
+  platformSettings: []
+  mosaicLayers: 1
+  characterMode: 1
+  documentPivot: {x: 0, y: 0}
+  documentAlignment: 7
+  importHiddenLayers: 0
+  layerMappingOption: 2
+  generatePhysicsShape: 0
+  paperDollMode: 0
+  keepDupilcateSpriteName: 0
+  generateTileAssets: 0
+  tilePaletteCellLayout: 0
+  tilePaletteHexagonLayout: 0
+  tilePaletteCellSize: {x: 1, y: 1, z: 0}
+  tilePaletteCellSizing: 0
+  transparencySortMode: 0
+  transparencySortAxis: {x: 0, y: 0, z: 1}
+  tileTemplate: {instanceID: 0}
+  padding: 4
+  spriteSizeExpand: 0
+  skeletonAssetReferenceID: 
+  pipeline: {instanceID: 0}
+  pipelineVersion: 
+  spriteCategoryList:
+    categories: []
+  spritePackingTag: 
+  resliceFromLayer: 0
+  pSDLayerImportSetting: []
+  psdLayers:
+  - name: Grupp 1
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 516f44b1dd9ea7f4989179f374dfbc17
+    layerID: 90
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: 2b4a3ce50d6f7384ebf6eeb4ed343b7e
+    layerID: 60
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: cover
+    spriteName: cover
+    isGroup: 0
+    parentIndex: 1
+    spriteID: acd47ae93de467c49ad9fa893c0a1519
+    layerID: 50
+    mosaicPosition: {x: 478, y: 128}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R arm
+    spriteName: R arm
+    isGroup: 0
+    parentIndex: 1
+    spriteID: c44f6d6f286d30e409dc0138b01772ec
+    layerID: 48
+    mosaicPosition: {x: 400, y: 128}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: second extend
+    spriteName: second extend
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 330bfc45acfbc814d9319fabc71099e4
+    layerID: 57
+    mosaicPosition: {x: 483, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: green part
+    spriteName: green part
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 6af81baac275c774197f6ba5f97a2f75
+    layerID: 54
+    mosaicPosition: {x: 455, y: 77}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: blade
+    spriteName: blade
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 71f49bf4010433d4fba7dba88956be31
+    layerID: 56
+    mosaicPosition: {x: 235, y: 351}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: extender
+    spriteName: extender
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 65f8118b27054764b869ba26eabe9744
+    layerID: 53
+    mosaicPosition: {x: 205, y: 432}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R arm kopiera
+    spriteName: R arm kopiera
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 7519f634799c1254aacbebc89d57923a
+    layerID: 86
+    mosaicPosition: {x: 4, y: 432}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R ear
+    spriteName: R ear
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 856d62985409b664ab49a836a4fed80f
+    layerID: 21
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: head
+    spriteName: head
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 27f0cb3169f620f499675576860f1a2a
+    layerID: 24
+    mosaicPosition: {x: 4, y: 260}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: torso
+    spriteName: torso
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9340081b1df8e4b4fb292fe15e421d33
+    layerID: 36
+    mosaicPosition: {x: 235, y: 128}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L ear
+    spriteName: L ear
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c4f0843e268bf8747ac79bef2cb2191a
+    layerID: 23
+    mosaicPosition: {x: 235, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R leg
+    spriteName: R leg
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 4a8099519645ba14296fd9e84ea7dcd9
+    layerID: 44
+    mosaicPosition: {x: 455, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: lower torso
+    spriteName: lower torso
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2c095dcffb0970c49a107662264f8a56
+    layerID: 41
+    mosaicPosition: {x: 235, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Layer 1
+    spriteName: Layer 1
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 21051db998f2f164d84acd21df158490
+    layerID: 92
+    mosaicPosition: {x: 101, y: 432}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: 9a301935a0dc85f458150b4a464fe989
+    layerID: 82
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: cover
+    spriteName: cover_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 4431b4ac0e76fb04b95214c3f2792650
+    layerID: 81
+    mosaicPosition: {x: 478, y: 166}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R arm
+    spriteName: R arm_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: fa5f6974df1b08744903a7da96c3467b
+    layerID: 80
+    mosaicPosition: {x: 367, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: second extend
+    spriteName: second extend_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 00530d939c69eee4b97cddbe3fd38d5d
+    layerID: 79
+    mosaicPosition: {x: 205, y: 481}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: green part
+    spriteName: green part_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 93ae09824aaa1dd468f84ec1f0c354e2
+    layerID: 78
+    mosaicPosition: {x: 235, y: 313}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: blade
+    spriteName: blade_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 69389b7c7f3777d4791efa4ac558f02f
+    layerID: 77
+    mosaicPosition: {x: 274, y: 351}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: extender
+    spriteName: extender_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: a690fb89edad1f74884147eb862d297e
+    layerID: 76
+    mosaicPosition: {x: 496, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L leg
+    spriteName: L leg
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0ccf22442dfca0742811ead1a50f1f98
+    layerID: 46
+    mosaicPosition: {x: 442, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  mosaicPSDLayers: []
+  rigPSDLayers:
+  - name: Grupp 1
+    spriteName: 
+    isGroup: 1
+    parentIndex: -1
+    spriteID: 516f44b1dd9ea7f4989179f374dfbc17
+    layerID: 90
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: R arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: 2b4a3ce50d6f7384ebf6eeb4ed343b7e
+    layerID: 60
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: cover
+    spriteName: cover
+    isGroup: 0
+    parentIndex: 1
+    spriteID: acd47ae93de467c49ad9fa893c0a1519
+    layerID: 50
+    mosaicPosition: {x: 478, y: 128}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R arm
+    spriteName: R arm
+    isGroup: 0
+    parentIndex: 1
+    spriteID: c44f6d6f286d30e409dc0138b01772ec
+    layerID: 48
+    mosaicPosition: {x: 400, y: 128}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: second extend
+    spriteName: second extend
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 330bfc45acfbc814d9319fabc71099e4
+    layerID: 57
+    mosaicPosition: {x: 483, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: green part
+    spriteName: green part
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 6af81baac275c774197f6ba5f97a2f75
+    layerID: 54
+    mosaicPosition: {x: 455, y: 77}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: blade
+    spriteName: blade
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 71f49bf4010433d4fba7dba88956be31
+    layerID: 56
+    mosaicPosition: {x: 235, y: 351}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: extender
+    spriteName: extender
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 65f8118b27054764b869ba26eabe9744
+    layerID: 53
+    mosaicPosition: {x: 205, y: 432}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R arm kopiera
+    spriteName: R arm kopiera
+    isGroup: 0
+    parentIndex: 1
+    spriteID: 7519f634799c1254aacbebc89d57923a
+    layerID: 86
+    mosaicPosition: {x: 4, y: 432}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R ear
+    spriteName: R ear
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 856d62985409b664ab49a836a4fed80f
+    layerID: 21
+    mosaicPosition: {x: 4, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: head
+    spriteName: head
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 27f0cb3169f620f499675576860f1a2a
+    layerID: 24
+    mosaicPosition: {x: 4, y: 260}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: torso
+    spriteName: torso
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 9340081b1df8e4b4fb292fe15e421d33
+    layerID: 36
+    mosaicPosition: {x: 235, y: 128}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L ear
+    spriteName: L ear
+    isGroup: 0
+    parentIndex: 0
+    spriteID: c4f0843e268bf8747ac79bef2cb2191a
+    layerID: 23
+    mosaicPosition: {x: 235, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R leg
+    spriteName: R leg
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 4a8099519645ba14296fd9e84ea7dcd9
+    layerID: 44
+    mosaicPosition: {x: 455, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: lower torso
+    spriteName: lower torso
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 2c095dcffb0970c49a107662264f8a56
+    layerID: 41
+    mosaicPosition: {x: 235, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: Layer 1
+    spriteName: Layer 1
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 21051db998f2f164d84acd21df158490
+    layerID: 92
+    mosaicPosition: {x: 101, y: 432}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L arm
+    spriteName: 
+    isGroup: 1
+    parentIndex: 0
+    spriteID: 9a301935a0dc85f458150b4a464fe989
+    layerID: 82
+    mosaicPosition: {x: 0, y: 0}
+    flatten: 0
+    isImported: 0
+    isVisible: 1
+  - name: cover
+    spriteName: cover_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 4431b4ac0e76fb04b95214c3f2792650
+    layerID: 81
+    mosaicPosition: {x: 478, y: 166}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: R arm
+    spriteName: R arm_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: fa5f6974df1b08744903a7da96c3467b
+    layerID: 80
+    mosaicPosition: {x: 367, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: second extend
+    spriteName: second extend_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 00530d939c69eee4b97cddbe3fd38d5d
+    layerID: 79
+    mosaicPosition: {x: 205, y: 481}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: green part
+    spriteName: green part_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 93ae09824aaa1dd468f84ec1f0c354e2
+    layerID: 78
+    mosaicPosition: {x: 235, y: 313}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: blade
+    spriteName: blade_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: 69389b7c7f3777d4791efa4ac558f02f
+    layerID: 77
+    mosaicPosition: {x: 274, y: 351}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: extender
+    spriteName: extender_1
+    isGroup: 0
+    parentIndex: 16
+    spriteID: a690fb89edad1f74884147eb862d297e
+    layerID: 76
+    mosaicPosition: {x: 496, y: 4}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  - name: L leg
+    spriteName: L leg
+    isGroup: 0
+    parentIndex: 0
+    spriteID: 0ccf22442dfca0742811ead1a50f1f98
+    layerID: 46
+    mosaicPosition: {x: 442, y: 224}
+    flatten: 0
+    isImported: 1
+    isVisible: 1
+  sharedRigPSDLayers: []
+  importFileNodeState: 1
+  platformSettingsDirtyTick: 0
+  spriteSizeExpandChanged: 0
+  generateGOHierarchy: 0
+  textureAssetName: gun cat Texture
+  prefabAssetName: gun cat Prefab
+  spriteLibAssetName: gun cat Sprite Lib
+  skeletonAssetName: 
+  secondarySpriteTextures: []
